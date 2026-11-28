@@ -24,3 +24,7 @@ Settings → Pages → Source: GitHub Actions. Workflow `.github/workflows/pages
 
 ## Catalog
 Edit `site/js/catalog.js` to add tools (`wingetId`, `chocoId`, `downloadUrl`).
+
+## License
+
+Free to use for anyone, personal or business: see LICENSE-BINARIES.md. The source code is licensed under the PolyForm Noncommercial License 1.0.0 (LICENSE): you may not use or incorporate it in a commercial product or project. For other licensing, contact kilrkrow on GitHub (https://github.com/kilrkrow).
